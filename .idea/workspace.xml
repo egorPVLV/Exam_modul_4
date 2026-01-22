@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="864de78a-b7a3-4e89-9180-3f4f25fccfcb" name="Changes" comment="Экзамен" />
+    <list default="true" id="864de78a-b7a3-4e89-9180-3f4f25fccfcb" name="Changes" comment="Экзамен">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Экзамен.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Экзамен.iml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,40 +20,42 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "egorPVLV"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;egorPVLV&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/egorPVLV/Exam_modul_4.git",
-    "accountId": "f1fe4c99-1889-4908-ad04-427172b0dd27"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/egorPVLV/Exam_modul_4.git&quot;,
+    &quot;accountId&quot;: &quot;f1fe4c99-1889-4908-ad04-427172b0dd27&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="38YnTdFFye1lMydXy9ZSn6UdN2F" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python tests.Python tests for tests.api.test_movies.TestMoviesAPI.executor": "Run",
-    "Python tests.Python tests for tests.api.test_movies.TestMoviesAPI.test_get_movies_list.executor": "Run",
-    "Python tests.Python tests for tests.api.test_movies.TestMoviesAPI.test_movies_filter_genre.executor": "Run",
-    "Python tests.Python tests in test_movies.py.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/egor6/PycharmProjects/Экзамен"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python tests.Python tests for tests.api.test_movies.TestMoviesAPI.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.api.test_movies.TestMoviesAPI.test_get_movies_list.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for tests.api.test_movies.TestMoviesAPI.test_movies_filter_genre.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_movies.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for tests.api.test_movies.TestMoviesAPI.test_get_movies_list_positive.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for tests.api.test_movies.TestMoviesAPI.test_movies_invalid_genre_filter.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/egor6/PycharmProjects/Экзамен&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\egor6\PycharmProjects\Экзамен" />
@@ -92,22 +97,6 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.api.test_movies.TestMoviesAPI.test_movies_filter_genre" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="Экзамен" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="RUN_TOOL" value="" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.api.test_movies.TestMoviesAPI.test_movies_filter_genre&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
     <configuration name="Python tests in test_movies.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="Экзамен" />
       <option name="ENV_FILES" value="" />
@@ -124,12 +113,49 @@
       <option name="_new_targetType" value="&quot;PATH&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="pytest for tests.api.test_movies.TestMoviesAPI.test_get_movies_list_positive" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="Экзамен" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.api.test_movies.TestMoviesAPI.test_get_movies_list_positive&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for tests.api.test_movies.TestMoviesAPI.test_movies_invalid_genre_filter" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="Экзамен" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.api.test_movies.TestMoviesAPI.test_movies_invalid_genre_filter&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
         <item itemvalue="Python tests.Python tests for tests.api.test_movies.TestMoviesAPI" />
+        <item itemvalue="Python tests.pytest for tests.api.test_movies.TestMoviesAPI.test_movies_invalid_genre_filter" />
+        <item itemvalue="Python tests.pytest for tests.api.test_movies.TestMoviesAPI.test_get_movies_list_positive" />
         <item itemvalue="Python tests.Python tests in test_movies.py" />
         <item itemvalue="Python tests.Python tests for tests.api.test_movies.TestMoviesAPI.test_get_movies_list" />
-        <item itemvalue="Python tests.Python tests for tests.api.test_movies.TestMoviesAPI.test_movies_filter_genre" />
       </list>
     </recent_temporary>
   </component>
